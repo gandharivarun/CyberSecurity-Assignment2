@@ -1,0 +1,2 @@
+<!DOCTYPE html>
+<html><head><title>Dashboard</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"></head><body class="container"><h2>User Dashboard</h2>{% if device_ok %}<div class="alert alert-success">Device verification token valid (anti-phishing active!)</div>{% else %}<div class="alert alert-warning">Device token missing or invalid. Some features may be limited.</div>{% endif %}<p>Welcome, {{ user }}!</p><a href="/logout">Logout</a><br><a href="/">Home</a></body></html>
